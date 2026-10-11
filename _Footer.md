@@ -1,0 +1,1 @@
+© 2026 Luis de Oliveira. Wiki text and personal content: all rights reserved. Site code: MIT License.
